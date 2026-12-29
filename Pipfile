@@ -4,14 +4,14 @@ verify_ssl = true
 name = "pypi"
 
 [packages]
-aiohttp = "*"
-dataclasses-json = "*"
-tenacity = "*"
+aiohttp = ">=3.8.0"
+dataclasses-json = ">=0.6.1"
+tenacity = ">=9.1.2,<10"
 
 [dev-packages]
-pytest = "*"
+pytest = ">=9.0.3,<10"
 pytest-aiohttp = "*"
-pytest-cov = "*"
+pytest-cov = ">=7.0.0,<8"
 
 [requires]
 python_version = "3.11"
